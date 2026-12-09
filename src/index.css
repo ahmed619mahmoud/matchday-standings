@@ -101,6 +101,7 @@ h1 {
 }
 
 .card {
+  min-width: 0;
   background: var(--surface);
   border: 1px solid var(--line);
   border-radius: 14px;
@@ -257,7 +258,7 @@ h2 {
 
 .result-form .row {
   display: grid;
-  grid-template-columns: 1fr 84px;
+  grid-template-columns: minmax(0, 1fr) 84px;
   gap: 10px;
 }
 
@@ -272,6 +273,8 @@ h2 {
 
 .result-form select,
 .result-form input {
+  min-width: 0;
+  width: 100%;
   background: var(--surface-2);
   border: 1px solid var(--line);
   border-radius: 8px;
